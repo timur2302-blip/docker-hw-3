@@ -5,16 +5,16 @@ import sys
 
 NUM_ROWS = 50
 
+COLUMNS = ["Brand", "Horsepower", "Price_mln", "Condition"]
 
-COLUMNS = ["COLUMN_1", "COLUMN_2", "COLUMN_3", "COLUMN_4"]
 
 def generate_row():
-
     return {
-        "COLUMN_1": random.randint(0, 100),
-        "COLUMN_2": round(random.uniform(1.5, 9.9), 2),
-        "COLUMN_3": random.randint(0, 100),
-        "COLUMN_4": random.choice(["A", "B", "C"]),
+
+    "Brand": random.choice(["Omoda", "Changan", "Geely", "Haval"]),
+    "Horsepower": random.randint(100, 250),
+    "Price_mln": round(random.uniform(1.5, 4.0), 2),
+    "Condition": random.choice(["New", "Used"])
     }
 
 OUTPUT_DIR = sys.argv[1] if len(sys.argv) > 1 else "/data"
